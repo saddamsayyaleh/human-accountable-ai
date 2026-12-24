@@ -1,0 +1,23 @@
+cff-version: "1.2.0"
+message: "Please cite this architecture brief by Saddam Sayyaleh. يُرجى الاستشهاد بالموجز باسم صدام سياله."
+title: "Human Accountable AI"
+authors:
+  - given-names: "Saddam"
+    family-names: "Sayyaleh"
+url: "https://github.com/saddamsayyaleh/human-accountable-ai"
+keywords:
+  - "human-accountable AI"
+  - "responsible AI"
+  - "AI governance"
+  - "humanitarian AI"
+  - "AI readiness"
+  - "international development"
+  - "human-in-the-loop"
+preferred-citation:
+  type: "report"
+  title: "Human Accountable AI: Architecture Brief"
+  authors:
+    - given-names: "Saddam"
+      family-names: "Sayyaleh"
+  url: "https://github.com/saddamsayyaleh/human-accountable-ai"
+  notes: "Bilingual architecture brief. The 21-day readiness review is a proposed service, not a certification or guarantee."
