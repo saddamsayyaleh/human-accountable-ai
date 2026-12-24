@@ -82,3 +82,10 @@ The **21-day readiness review** is a proposed service. We would test one change 
 <p><a href="https://saddamsayyaleh.com/ar/experience/">من عملي في الأردن ومصر</a> · <a href="https://theimpactconnector.com/ar/practice/ai-lab/readiness/">مختبر الذكاء الاصطناعي في «أثر مشترك» · تقييم ذاتي من 12 سؤالًا</a></p>
 
 </div>
+
+## Related work and author identity · أعمال مرتبطة وهوية المؤلف
+
+- [Saddam Sayyaleh — personal website](https://saddamsayyaleh.com/) · [الموقع الشخصي](https://saddamsayyaleh.com/ar/) · [ORCID 0009-0000-6665-374X](https://orcid.org/0009-0000-6665-374X)
+- [Beyond 429 — Living Standard · v4](https://github.com/saddamsayyaleh/beyond-429) · [ما بعد 429](https://saddamsayyaleh.com/ar/beyond-429/): digital inclusion, access to essential services and human-centred accountability.
+- [Human Accountable AI](https://github.com/saddamsayyaleh/human-accountable-ai): responsible AI governance and human-accountable workflows in international development.
+- [Applied AI Workflow Lab — public repository](https://github.com/saddamsayyaleh/saddamsayyaleh.github.io) · [The Impact Connector AI Lab](https://theimpactconnector.com/en/practice/ai-lab/) · [AI readiness assessment](https://theimpactconnector.com/en/practice/ai-lab/readiness/) · [تقييم الجاهزية](https://theimpactconnector.com/ar/practice/ai-lab/readiness/). The Impact Connector is a separate platform founded by Saddam Sayyaleh.
