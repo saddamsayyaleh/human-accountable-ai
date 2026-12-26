@@ -6,6 +6,42 @@
 
 [English brief · PDF, 2 pages](./Architecture-Brief-EN.pdf) · [الموجز بالعربية · صفحتان](./Architecture-Brief-AR.pdf) · [اقرأ بالعربية](#arabic)
 
+## Human Accountable AI (HAA) — Architecture and Research Status
+
+Human Accountable AI is a practitioner-developed architecture informed by my work in community participation, international development and humanitarian operations.
+
+The original architecture brief, published in December 2026, illustrates how seven AI roles can support human review through HARNESS, GRAPH and LOOP. Human authorisation remains a requirement of the design.
+
+Version 0.2 preserves HARNESS, GRAPH and LOOP while extending their operational meaning: how authority, evidence, responsibilities and obligations to people are preserved when plans and decisions change.
+
+HAA remains an exploratory architecture. Its examples illustrate proposed mechanisms. Its effectiveness and comparative advantages have not been established. The proposed 21-day readiness review is not a certification.
+
+The original English and Arabic architecture briefs remain available as part of the [project's version history](https://github.com/saddamsayyaleh/human-accountable-ai/tree/257bf397bc80012b9f569dc05804923e25505c1b).
+
+Saddam Sayyaleh
+
+[Read HAA v0.2 — Architecture refinement](./HAA-v0.2.md) · [HAA v0.2 English brief (PDF)](./HAA-v0.2-EN.pdf)
+
+<div dir="rtl" lang="ar">
+
+<h2>الذكاء الاصطناعي الخاضع للمساءلة البشرية (HAA) — البنية وحالة البحث</h2>
+
+<p>طوّرتُ هذه البنية انطلاقًا من تجربتي العملية في المشاركة المجتمعية والتنمية الدولية والعمل الإنساني.</p>
+
+<p>يوضّح الموجز الأصلي، المنشور في كانون الأول 2026، كيف يمكن لسبعة أدوار للذكاء الاصطناعي أن تدعم المراجعة البشرية من خلال HARNESS وGRAPH وLOOP، مع بقاء الموافقة البشرية شرطًا أساسيًا في طريقة العمل.</p>
+
+<p>يحافظ الإصدار 0.2 على HARNESS وGRAPH وLOOP، ويوسّع معناها العملي: كيف نحافظ على الصلاحيات والأدلة والمسؤوليات والالتزامات تجاه الناس حين تتغيّر الخطط والقرارات؟</p>
+
+<p>ما زالت HAA بنية استكشافية. وتوضّح أمثلتها آليات مقترحة للعمل، ولم تثبت بعد فعاليتها أو مزاياها مقارنة بالبدائل. كما أن مراجعة الجاهزية المقترحة على مدى 21 يومًا لا تمنح شهادة اعتماد.</p>
+
+<p>يبقى الموجز الأصلي باللغتين العربية والإنجليزية متاحًا ضمن <a href="https://github.com/saddamsayyaleh/human-accountable-ai/tree/257bf397bc80012b9f569dc05804923e25505c1b">سجلّ إصدارات المشروع</a>.</p>
+
+<p>صدام سياله</p>
+
+<p><a href="./HAA-v0.2.md">اطّلعوا على الإصدار 0.2 — تطوير البنية</a> · <a href="./HAA-v0.2-AR.pdf">موجز الإصدار 0.2 بالعربية (PDF)</a></p>
+
+</div>
+
 I am a social entrepreneur and international development advisor, translating 15 years of lived and professional field experience into useful technology, practical AI tools and new ways of working. My work connects evidence, human judgement and technology to help people and organisations make better decisions.
 
 Technology is not where my expertise began. It is how I make what I have learnt useful to others.
@@ -24,7 +60,7 @@ That question shapes the way I’m learning to work with seven AI agents. I want
 2. **The agents compare their work (GRAPH).** Lipa coordinates. MENA checks the source and Mira checks the meaning in Arabic and English. WebWeb checks access, Hunter checks partner commitments and Saddam Junior checks grant terms. They can question one another’s conclusions.
 3. **We check the revision (LOOP).** Astra tests a copy. If the plan still leaves out a concern, I can send it back. Lipa records my reasons so the agents know which parts to revisit and test again.
 
-I step in when evidence is missing, confidence falls below the agreed level, consent or safety is uncertain, the agents disagree or a task needs new permissions or more money. I decide whether to revise, stop or approve. An agent cannot send an email, spend money or publish on my behalf without my approval.
+I step in when evidence is missing, confidence falls below the agreed level, consent or safety is uncertain, the agents disagree or a task needs new permissions or more money. I decide whether to revise, stop or approve. An agent must have my approval before sending an email, spending money or publishing on my behalf.
 
 ### What I did and what the brief illustrates
 
