@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: Cite the individual immutable published revision.
+title: الذكاء الاصطناعي الخاضع للمساءلة البشرية (HAA) — تطوير البنية، الإصدار 0.2
+authors:
+- family-names: Sayyaleh
+  given-names: Saddam
+  orcid: https://orcid.org/0009-0000-6665-374X
+version: '0.2'
+date-released: '2026-12-26'
+url: https://github.com/saddamsayyaleh/human-accountable-ai/blob/9969b54ebc4e3f667e342691cd6d608b01b5b31d/HAA-v0.2-AR.md
+abstract: حين تتغيّر الخطّة، مَن يبقى مسؤولًا عن الردّ على الناس، ومَن يتأكّد من وصول
+  المساعدة إليهم؟ طوّرتُ بنية الذكاء الاصطناعي الخاضع للمساءلة البشرية (HAA) انطلاقًا
+  من أسئلة واجهتني في المشاركة المجتمعية والتنمية والعمل الإنساني. في الإصدار 0.2،
+  تحدّد HARNESS حدود الصلاحيات البشرية، وتربط GRAPH كلّ قرار بأدلّته ومَن يتحمّل مسؤوليته،
+  وتتابع LOOP ما وصل إلى الناس وما بقي من احتياجاتهم.
+license: CC-BY-4.0

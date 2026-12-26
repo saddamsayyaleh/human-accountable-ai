@@ -8,37 +8,33 @@
 
 ## Human Accountable AI (HAA) — Architecture and Research Status
 
-Human Accountable AI is a practitioner-developed architecture informed by my work in community participation, international development and humanitarian operations.
+When a plan changes, who still owes people an answer, and who checks that help reaches them? I developed Human Accountable AI (HAA) from questions I faced in community participation, development and humanitarian work.
 
-The original architecture brief, published in December 2026, illustrates how seven AI roles can support human review through HARNESS, GRAPH and LOOP. Human authorisation remains a requirement of the design.
+In HAA v0.2, HARNESS sets the limits of human authority, GRAPH links decisions to evidence and named responsibilities, and LOOP checks delivery and what people still need. Human authorisation remains a requirement of the design.
 
-Version 0.2 preserves HARNESS, GRAPH and LOOP while extending their operational meaning: how authority, evidence, responsibilities and obligations to people are preserved when plans and decisions change.
-
-HAA remains an exploratory architecture. Its examples illustrate proposed mechanisms. Its effectiveness and comparative advantages have not been established. The proposed 21-day readiness review is not a certification.
+I designed HAA as an evolving architecture that practitioners and nonprofit networks can test and refine in their own workflows. For the next phase, I propose working with them to compare HAA with their usual procedures when an approved plan changes.
 
 The original English and Arabic architecture briefs remain available as part of the [project's version history](https://github.com/saddamsayyaleh/human-accountable-ai/tree/257bf397bc80012b9f569dc05804923e25505c1b).
 
 Saddam Sayyaleh
 
-[Read HAA v0.2 — Architecture refinement](./HAA-v0.2.md) · [HAA v0.2 English brief (PDF)](./HAA-v0.2-EN.pdf)
+[Read HAA v0.2 — Architecture refinement](./HAA-v0.2.md) · [English (HTML)](./HAA-v0.2-EN.html) · [English (Markdown)](./HAA-v0.2-EN.md) · [HAA v0.2 English brief (PDF)](./HAA-v0.2-EN.pdf)
 
 <div dir="rtl" lang="ar">
 
 <h2>الذكاء الاصطناعي الخاضع للمساءلة البشرية (HAA) — البنية وحالة البحث</h2>
 
-<p>طوّرتُ هذه البنية انطلاقًا من تجربتي العملية في المشاركة المجتمعية والتنمية الدولية والعمل الإنساني.</p>
+<p>حين تتغيّر الخطّة، مَن يبقى مسؤولًا عن الردّ على الناس، ومَن يتأكّد من وصول المساعدة إليهم؟ طوّرتُ بنية الذكاء الاصطناعي الخاضع للمساءلة البشرية (HAA) انطلاقًا من أسئلة واجهتني في المشاركة المجتمعية والتنمية والعمل الإنساني.</p>
 
-<p>يوضّح الموجز الأصلي، المنشور في كانون الأول 2026، كيف يمكن لسبعة أدوار للذكاء الاصطناعي أن تدعم المراجعة البشرية من خلال HARNESS وGRAPH وLOOP، مع بقاء الموافقة البشرية شرطًا أساسيًا في طريقة العمل.</p>
+<p>في الإصدار 0.2، تحدّد HARNESS حدود الصلاحيات البشرية، وتربط GRAPH كلّ قرار بأدلّته ومَن يتحمّل مسؤوليته، وتتابع LOOP ما وصل إلى الناس وما بقي من احتياجاتهم. وتبقى الموافقة البشرية شرطًا في التصميم.</p>
 
-<p>يحافظ الإصدار 0.2 على HARNESS وGRAPH وLOOP، ويوسّع معناها العملي: كيف نحافظ على الصلاحيات والأدلة والمسؤوليات والالتزامات تجاه الناس حين تتغيّر الخطط والقرارات؟</p>
-
-<p>ما زالت HAA بنية استكشافية. وتوضّح أمثلتها آليات مقترحة للعمل، ولم تثبت بعد فعاليتها أو مزاياها مقارنة بالبدائل. كما أن مراجعة الجاهزية المقترحة على مدى 21 يومًا لا تمنح شهادة اعتماد.</p>
+<p>صمّمتُ بنية HAA لتتطوّر مع الممارسة، بحيث يستطيع العاملون في الميدان وشبكات المنظمات غير الربحية تجربتها في عملهم اليومي وتحسينها. أقترح في المرحلة المقبلة أن نقارن معهم بين استخدام HAA وإجراءاتهم المعتادة حين تتغيّر خطّة معتمدة.</p>
 
 <p>يبقى الموجز الأصلي باللغتين العربية والإنجليزية متاحًا ضمن <a href="https://github.com/saddamsayyaleh/human-accountable-ai/tree/257bf397bc80012b9f569dc05804923e25505c1b">سجلّ إصدارات المشروع</a>.</p>
 
 <p>صدام سياله</p>
 
-<p><a href="./HAA-v0.2.md">اطّلعوا على الإصدار 0.2 — تطوير البنية</a> · <a href="./HAA-v0.2-AR.pdf">موجز الإصدار 0.2 بالعربية (PDF)</a></p>
+<p><a href="./HAA-v0.2.md">اطّلعوا على الإصدار 0.2 — تطوير البنية</a> · <a href="./HAA-v0.2-AR.html">العربية (HTML)</a> · <a href="./HAA-v0.2-AR.md">العربية (Markdown)</a> · <a href="./HAA-v0.2-AR.pdf">موجز الإصدار 0.2 بالعربية (PDF)</a></p>
 
 </div>
 
@@ -64,11 +60,11 @@ I step in when evidence is missing, confidence falls below the agreed level, con
 
 ### What I did and what the brief illustrates
 
-The study in Ma’an was real. The repairs-only plan is an illustration. In Cairo, I led Anera’s early external coordination in Egypt for the Gaza response and worked with World Central Kitchen on tent specifications and sourcing. [At the time of the interview](https://www.thisamericanlife.org/817/transcript), the tents had yet to cross. I don’t know whether they reached families.
+The study in Ma’an was real. I use the hypothetical repairs-only plan to show how part of what people say can disappear from a decision. In the [interview broadcast on 1 December 2023](https://www.thisamericanlife.org/817/transcript), I described our work to source tents and coordinate their delivery to Gaza. At that point the tents had yet to cross; the account is limited to the interview period.
 
-For a bid to a UN agency in Mozambique, I advised a UK-based organisation on strategic partnerships and organisational development. The bid involved a software company. I use a fictional clinic visit and a hypothetical reporting deadline to explain how I would check the proposal. Implementation and outcomes remain unconfirmed.
+While developing a project proposal in Mozambique, I interviewed a health practitioner. Those interviews informed the clinic-access illustration: a reviewer needs to establish what prevented someone from reaching a clinic before recording a conclusion about vaccination.
 
-The **21-day readiness review** is a proposed service. We would test one change with fictional material, name a human reviewer and decide whether to stop, revise or expand. It offers no certification or guarantee of readiness.
+The **21-day readiness review** helps teams examine their working practices by testing one change with fictional material, naming a human reviewer and deciding whether to stop, revise or expand. It is a proposed review, not a certification.
 
 **Try it with your next report.** Pick one concern. Find the line in the plan that addresses it. Who will tell the person who raised it what changed, or why nothing could change?
 
@@ -107,11 +103,11 @@ The **21-day readiness review** is a proposed service. We would test one change 
 
 <h3>ما الذي عملتُ عليه؟ وما الذي أوردته للتوضيح؟</h3>
 
-<p>الدراسة في معان جزء من عملي، أمّا الخطّة التي تقتصر على الصيانة فمثال افتراضي. ومن القاهرة، قدتُ التنسيق الخارجي لمؤسسة «أنيرا» في مصر في بداية الاستجابة لغزّة. وعملتُ مع «المطبخ المركزي العالمي» على مواصفات الخيام وترتيبات توريدها. <a href="https://www.thisamericanlife.org/817/transcript">وقت المقابلة</a> لم تكن الخيام قد عبرت. ولا أعرف إن كانت قد وصلت إلى الأسر.</p>
+<p>الدراسة في معان جزء من عملي. استخدمتُ الخطّة الافتراضية التي تقتصر على الصيانة لأوضّح كيف يمكن أن يغيب جزء من كلام الناس عن القرار. وفي <a href="https://www.thisamericanlife.org/817/transcript">المقابلة التي بُثّت في 1 كانون الأول 2023</a>، تحدّثتُ عن عملنا لتأمين الخيام وتنسيق إيصالها إلى غزّة. يومها لم تكن الخيام قد عبرت بعد؛ ويقتصر هذا الوصف على فترة المقابلة.</p>
 
-<p>قدّمتُ المشورة في الشراكات الاستراتيجية والتطوير المؤسسي لمؤسسة مقرّها المملكة المتحدة، أثناء إعدادها عرضًا مع شركة برمجيات لوكالة أممية في موزمبيق. زيارة العيادة وموعد تسليم التقرير مثالان افتراضيان أوضّح بهما كيف أراجع العرض. لا أستطيع تأكيد ما نُفّذ منه أو ما نتج عنه.</p>
+<p>أثناء إعداد مقترح مشروع في موزمبيق، أجريتُ مقابلات مع أحد العاملين في القطاع الصحي. واستندتُ إليها في صياغة مثال الوصول إلى العيادة: على مَن يراجع الحالة أن يتبيّن ما حال دون وصول الشخص قبل أن يستخلص نتيجة تتعلّق بالتطعيم.</p>
 
-<p><strong>مراجعة الجاهزية على مدى 21 يومًا</strong> خدمة أقترحها على الفرق. نجرّب تعديلًا واحدًا ببيانات افتراضية، ونسمّي شخصًا يتولّى المراجعة، ثم نقرّر معًا إن كنّا سنتوقّف أو نعدّل الطريقة أو نوسّع التجربة. هذه المراجعة لا تمنح شهادة ولا تضمن الجاهزية.</p>
+<p><strong>مراجعة الجاهزية على مدى 21 يومًا</strong> تساعد الفِرق على فحص طريقة عملها؛ نجرّب تعديلًا واحدًا ببيانات افتراضية، ونسمّي شخصًا يتولّى المراجعة، ثم نقرّر إن كنّا سنتوقّف أو نعدّل الطريقة أو نوسّع التجربة. هذه مراجعة مقترحة لا تمنح شهادة اعتماد.</p>
 
 <p><strong>جرّبوا هذا مع تقريركم المقبل.</strong> اختاروا مسألة أثارها أحدهم. أين تجدونها في الخطّة؟ ومَن سيعود إليه ليشرح له ما تغيّر، أو لماذا تعذّر علينا أن نغيّر شيئًا؟</p>
 
@@ -125,3 +121,13 @@ The **21-day readiness review** is a proposed service. We would test one change 
 - [Beyond 429 — Living Standard · v4](https://github.com/saddamsayyaleh/beyond-429) · [ما بعد 429](https://saddamsayyaleh.com/ar/beyond-429/): digital inclusion, access to essential services and human-centred accountability.
 - [Human Accountable AI](https://github.com/saddamsayyaleh/human-accountable-ai): responsible AI governance and human-accountable workflows in international development.
 - [Applied AI Workflow Lab — public repository](https://github.com/saddamsayyaleh/saddamsayyaleh.github.io) · [The Impact Connector AI Lab](https://theimpactconnector.com/en/practice/ai-lab/) · [AI readiness assessment](https://theimpactconnector.com/en/practice/ai-lab/readiness/) · [تقييم الجاهزية](https://theimpactconnector.com/ar/practice/ai-lab/readiness/). The Impact Connector is a separate platform founded by Saddam Sayyaleh.
+
+## Licence · الترخيص
+
+HAA v0.2 authored content is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Embedded fonts retain their respective licences (see [font licences](./font-licences/)).
+
+<div dir="rtl" lang="ar">
+
+محتوى الإصدار 0.2 من HAA متاح بموجب ترخيص <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. وتخضع الخطوط المضمّنة لتراخيصها الخاصة.
+
+</div>

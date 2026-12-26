@@ -1,0 +1,15 @@
+# HAA v0.2 · 26 December 2026
+
+## EN
+
+When a plan changes, who still owes people an answer, and who checks that help reaches them? I developed Human Accountable AI (HAA) from questions I faced in community participation, development and humanitarian work. In HAA v0.2, HARNESS sets the limits of human authority, GRAPH links decisions to evidence and named responsibilities, and LOOP checks delivery and what people still need.
+
+[HTML](HAA-v0.2-EN.html) · [Markdown](HAA-v0.2-EN.md)
+
+## AR
+
+حين تتغيّر الخطّة، مَن يبقى مسؤولًا عن الردّ على الناس، ومَن يتأكّد من وصول المساعدة إليهم؟ طوّرتُ بنية الذكاء الاصطناعي الخاضع للمساءلة البشرية (HAA) انطلاقًا من أسئلة واجهتني في المشاركة المجتمعية والتنمية والعمل الإنساني. في الإصدار 0.2، تحدّد HARNESS حدود الصلاحيات البشرية، وتربط GRAPH كلّ قرار بأدلّته ومَن يتحمّل مسؤوليته، وتتابع LOOP ما وصل إلى الناس وما بقي من احتياجاتهم.
+
+[HTML](HAA-v0.2-AR.html) · [Markdown](HAA-v0.2-AR.md)
+
+Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

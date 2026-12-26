@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: Cite the individual immutable published revision.
+title: Human Accountable AI (HAA) v0.2 — Architecture refinement
+authors:
+- family-names: Sayyaleh
+  given-names: Saddam
+  orcid: https://orcid.org/0009-0000-6665-374X
+version: '0.2'
+date-released: '2026-12-26'
+url: https://github.com/saddamsayyaleh/human-accountable-ai/blob/9969b54ebc4e3f667e342691cd6d608b01b5b31d/HAA-v0.2-EN.md
+abstract: When a plan changes, who still owes people an answer, and who checks that
+  help reaches them? I developed Human Accountable AI (HAA) from questions I faced
+  in community participation, development and humanitarian work. In HAA v0.2, HARNESS
+  sets the limits of human authority, GRAPH links decisions to evidence and named
+  responsibilities, and LOOP checks delivery and what people still need.
+license: CC-BY-4.0
