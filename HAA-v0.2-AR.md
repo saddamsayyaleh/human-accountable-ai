@@ -20,7 +20,7 @@ HUMAN ACCOUNTABLE AI · الإصدار 0.2
 
 - تاريخ النشر — 26 كانون الأول 2026
 
-- المصدر المعتمد — [النص المنشور للإصدار 0.2](https://github.com/saddamsayyaleh/human-accountable-ai/blob/9969b54ebc4e3f667e342691cd6d608b01b5b31d/HAA-v0.2-AR.md)
+- المصدر المعتمد — [النص المنشور للإصدار 0.2](https://github.com/saddamsayyaleh/human-accountable-ai/blob/ac3c956cc60169fb12766255f06007afc0af5ebf/HAA-v0.2-AR.md)
 
 - الترخيص — [المشاع الإبداعي — نسب المصنّف 4.0 دولي](https://creativecommons.org/licenses/by/4.0/)
 

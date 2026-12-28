@@ -18,7 +18,7 @@ Saddam Sayyaleh / صدام سياله   ·   Publication date: 26 December 2026 
 
 - Published — 26 December 2026
 
-- Canonical source — [Published HAA v0.2 text](https://github.com/saddamsayyaleh/human-accountable-ai/blob/9969b54ebc4e3f667e342691cd6d608b01b5b31d/HAA-v0.2-EN.md)
+- Canonical source — [Published HAA v0.2 text](https://github.com/saddamsayyaleh/human-accountable-ai/blob/ac3c956cc60169fb12766255f06007afc0af5ebf/HAA-v0.2-EN.md)
 
 - Licence — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
