@@ -124,10 +124,14 @@ The **21-day readiness review** helps teams examine their working practices by t
 
 ## Licence · الترخيص
 
-HAA v0.2 authored content is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Embedded fonts retain their respective licences (see [font licences](./font-licences/)).
+**Original Architecture Briefs (23 December 2026).** Saddam Sayyaleh reserves all rights in his original work in the English and Arabic briefs, subject to existing licences and third-party rights.
+
+**HAA v0.2 (26 December 2026).** The authored content published in `ac3c956` remains under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), including any of that text reused in later editions.
+
+**HAA v0.3 and later.** Saddam Sayyaleh reserves all rights in new original material. You may read, cite and reference it for non-commercial research and education with proper attribution. See the [full terms](./LICENSE.md) for uses requiring prior written permission. Embedded fonts retain their [own licences](./font-licences/).
 
 <div dir="rtl" lang="ar">
-
-محتوى الإصدار 0.2 من HAA متاح بموجب ترخيص <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. وتخضع الخطوط المضمّنة لتراخيصها الخاصة.
-
+<p><strong>الموجز الأصلي باللغتين العربية والإنجليزية (23 كانون الأول 2026).</strong> يحتفظ صدام سياله بجميع حقوقه في عمله الأصلي في كلتا النسختين، مع مراعاة التراخيص السابقة وحقوق الغير.</p>
+<p><strong>الإصدار 0.2 من <bdi dir="ltr">HAA</bdi> (26 كانون الأول 2026).</strong> يظلّ محتوى المؤلّف المنشور في المراجعة <code>ac3c956</code> خاضعاً لرخصة <a href="https://creativecommons.org/licenses/by/4.0/" dir="ltr">CC BY 4.0</a>، بما في ذلك أيّ جزء من النص يُعاد استخدامه في إصدارات لاحقة.</p>
+<p><strong>الإصدار 0.3 وما يليه.</strong> يحتفظ صدام سياله بجميع حقوقه في المواد الأصلية الجديدة. يمكنكم قراءتها والاستشهاد بها والإحالة إليها لأغراض البحث والتعليم غير التجارية، مع نسبها إلى المؤلّف. تبيّن <a href="./LICENSE.md">الشروط الكاملة</a> الاستخدامات التي تتطلّب إذناً كتابياً مسبقاً. وتحتفظ الخطوط المضمّنة <a href="./font-licences/">بتراخيصها الخاصة</a>.</p>
 </div>
