@@ -9,3 +9,11 @@ version: '0.2'
 date-released: '2026-12-26'
 url: https://github.com/saddamsayyaleh/human-accountable-ai/tree/ac3c956cc60169fb12766255f06007afc0af5ebf
 license: CC-BY-4.0
+keywords:
+  - "human-accountable AI"
+  - "responsible AI"
+  - "AI governance"
+  - "humanitarian AI"
+  - "AI readiness"
+  - "international development"
+  - "human-in-the-loop"
